@@ -4,6 +4,8 @@ A sparrow, a satchel and a ferry to catch. Fly twelve postal routes across an Eg
 
 [Play in a browser](https://omar-motion.itch.io/parcelwing) · [See how the flight model works](docs/flight.md) · [Get the HTML5 build](dist/Parcelwing.zip)
 
+[Download the gameplay clip](https://raw.githubusercontent.com/OmarElsiry/parcelwing/main/docs/Parcelwing-gameplay.mp4)
+
 ![A wind-assisted delivery above a canal](docs/canal.png)
 
 ### First flight
@@ -52,3 +54,7 @@ python3 src/build.py
 Created by **Omar Motion** for the Sparrow theme of [Ultimate AI-Powered Game Jam #10](https://itch.io/jam/ultimate-ai-powered-game-jam-10). OpenAI Codex was used extensively for game design, MiniScript and JavaScript, vector drawing programs, procedural music and sounds, text, and testing. The game uses [MiniScript](https://miniscript.org/), [Soda](https://github.com/JoeStrout/soda), [raylib-miniscript](https://github.com/JoeStrout/raylib-miniscript) and raylib.
 
 Original code is under [MIT](LICENSE). Original illustrations, game screenshots and sound are under [CC BY 4.0](LICENSE-CC-BY-4.0). Please credit **Omar Motion — Parcelwing**, link to [this repository](https://github.com/OmarElsiry/parcelwing) and [the license](https://creativecommons.org/licenses/by/4.0/), and note changes. Fonts and runtime components keep their [own licenses](THIRD_PARTY_NOTICES.md). The playable archive contains a mix of those components.
+
+### Gameplay recording
+
+The video shows edited gameplay from five routes captured locally with Playwright. The original game audio was rendered again with the same Web Audio engine and synchronized to the cuts. OpenAI Codex assisted with capture, editing and review. The clip is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with attribution to Omar Motion.
